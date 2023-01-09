@@ -1,3 +1,14 @@
-Welcome to the AAAGame2022 wiki!
+# System Requirements
+Unity Version: 2021.3.11f1
 
-Programming Requirements
+# Programming Requirements
+## Combat System
+* [[Element System]]
+* [[Debuff]]
+* [[Abilities]]
+* [[Base Stats]]
+## Overworld
+* [[Movement]]
+* [[Camera]]
+* [[Cutscene]]
+* [[Quest]]
