@@ -5,7 +5,7 @@ Unity Version: 2021.3.11f1
 ## Combat System
 * [[Element System]]
 * [[Debuff]]
-* [[Abilities]]
+* [[Skill]]
 * [[Base Stats]]
 ## Overworld
 * [[Movement]]
