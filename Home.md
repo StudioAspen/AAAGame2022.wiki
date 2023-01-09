@@ -12,3 +12,6 @@ Unity Version: 2021.3.11f1
 * [[Camera]]
 * [[Cutscene]]
 * [[Quest]]
+* [[Dialogue]]
+* [[Saving]]
+* [[Items]]?
