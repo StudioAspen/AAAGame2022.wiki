@@ -9,12 +9,20 @@ Unity Version: 2021.3.11f1
 * [[Debuff]]
 * [[Skill]]
 * [[Stat]]
+
 ## Overworld
 * [[Overworld]]
 * [[Movement]]
 * [[Camera]]
 * [[Cutscene]]
-* [[Quest]]
 * [[Dialogue]]
-* [[Saving]]
-* [[Items]]?
+* [[NPC]]
+
+## Menus
+* [[Quest]]
+* [[Saving]]?
+* [[Character Page]]?
+* [[Map]]?
+* [[Options]]?
+* [[Inventory]]?
+  * [[Item]]?
