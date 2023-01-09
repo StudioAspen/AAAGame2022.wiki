@@ -11,6 +11,7 @@ Two different types of dialogue one that takes up the whole screen and one that 
 * Names for each character in the conversation
 * Portraits for each character in the conversation
 * 1 or more characters should be able to talk in a conversation
+* have the ability to trigger another event at the end of the dialogue
 
 ![image](https://user-images.githubusercontent.com/36254391/211233112-71f50fab-5b80-4dd6-9122-47de7bd43550.png)
 
