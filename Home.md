@@ -6,7 +6,7 @@ Unity Version: 2021.3.11f1
 * [[Element System]]
 * [[Debuff]]
 * [[Skill]]
-* [[Base Stats]]
+* [[Stat]]
 ## Overworld
 * [[Movement]]
 * [[Camera]]
