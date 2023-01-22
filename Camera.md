@@ -8,6 +8,6 @@ We mainly need camera control during a [[Cutscene]] for dramatic stage direction
 1. Change focus on game object
 
 ## Overworld
-(this can be done when you encounter a problem with any overworld geometry)
+(this is lower priority since it might not be needed if there are no problems with the overworld camera)
 1. Putting the camera on rails depending on where the player is
     1. https://www.youtube.com/watch?v=B3LYJINnYtE
