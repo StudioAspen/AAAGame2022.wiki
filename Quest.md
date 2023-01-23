@@ -11,6 +11,3 @@ The player needs a way to see their objectives given to them by either the game 
     1. [[NPC]] can give quest (not a priority since it is no involved in screen play)
 1. Removing quests
     1. Triggerable by collision, end of combat, end of cutscene
-
-# Implementation
-1. Have an `QuestSystem` class that controls all the quests that the player accepted
