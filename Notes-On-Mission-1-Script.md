@@ -1,5 +1,6 @@
 # Intro
-This doc describes how to organize and put together the different systems involved with the mission 1 screen play. There are a lot of acting directions for the dialogue, I need to ask about the specifics, so for now ignore them
+This doc describes how to organize and put together the different systems involved with the mission 1 screen play. Anything that involves a Cutscene uses timelines and anything that is a dialogue is purely using text in a dialogue box (that means no camera movement 
+or extra effects)
 
 Alonso = main character
 Cynthi = friend
@@ -7,20 +8,30 @@ Cynthi = friend
 
 # Pt1 / Movement and Basic Combat Tutorial
 1. [[Cutscene]] showing off the city (pg 1)
-1. [[Cutscene]] introducing our Alonso  (pg 2)
-1. [[Dialogue]] between 2 people Alonso and Cynthi (pg 3-6)
-1. Give players freedom for [[Movement]] and [[Quest]] to find the academic institute (pg 6-7)
-1. After finding the institute area we have more [[Cutscene]] and [[Dialogue]] with people in shops (pg 7-9)
+   1. Wide of dome
+   1. close up of city
+   1. close up of scity street
+   1. zoom to forest
+1. [[Dialogue]] between 2 people Alonso and Cynthi (pg 3-7)
+1. Give players freedom for [[Movement]] and [[Quest]] to "Discover Academic Institute" (pg 6-7)
+1. Player walks into market area and has some [[Dialogue]] with Zinnia in shops (pg 7-9)
 1. Basic [[Combat System]] tutorial mana generating basic attacks and regular skill (no elements), Cynthi wins (pg 9)
+1. Player will have freedom of movement and still needs to find the Academic Institute
 
 # Pt2 / Combat Tutorial with elements
-1. More [[Cutscene]] and [[Dialogue]] with the professor that introduces Alonso to his elemental arm [[Unlock System]] (pg 9-13)
-1. [[Combat System]] tutorial with elements (pg 13) (how many new elements? and which ones? gotta ask design)
-1. [[Cutscene]] and [[Dialogue]] directly after [[Combat System]] (pg 13-15)
+1. Once the player reaches the academic institute it will trigger some dialogue and completion of quest "Discover Academic Institute"
+1. More [[Dialogue]] with the professor that introduces Alonso to his elemental arm (pg 9-13)
+1. [[Combat System]] tutorial with elements (pg 13)
+1. [[Dialogue]] directly after combat (pg 13-15)
 
 # Pt3 / Real Combat that can result in game over
-1. [[Movement]] control is returned and new [[Quest]] is given, return to the memorial (pg 15)
+1. [[Movement]] control is returned and new [[Quest]] is given, "Return to the Memorial" (pg 15)
 1. The market now has [[NPC]]s walking around. (pg 15)
-1. The player will trigger more [[Dialogue]] and [[Cutscene]]s of the panic (pg 15-17)
-1. Real Combat encounter where a loss will result in game over (pg 17)
-1. Final [[Dialogue]] and [[Cutscene]]s that fade to white (pg 18)
+1. Once the player reaches the memorial trigger [[Dialogue]] (with screen shake?) of the panic (pg 15-17)
+1. Return movement control and is guided by invisible walls to go to the outskirts where the player triggers [[Dialogue]]
+1. Real Combat encounter where a loss will result in game over (back to title screen) (pg 17)
+1. Final [[Dialogue]] that fades to white in the end (pg 18)
+1. Transition to credits sequence
+
+# Source Doc
+(https://docs.google.com/document/d/1rj4ltTQZD3VlH2MufYqn4oGw74zJQ3xZZPh-H8a82sk/edit)
