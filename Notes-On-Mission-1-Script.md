@@ -1,8 +1,7 @@
 # Intro
-This doc describes how to organize and put together the different systems involved with the mission 1 screen play. Anything that involves a Cutscene uses timelines and anything that is a dialogue is purely using text in a dialogue box (that means no camera movement 
-or extra effects)
+This doc describes how to organize and put together the different systems involved with the mission 1 screen play. Anything that involves a Cutscene uses timelines and anything that is a dialogue is purely using text in a dialogue box (that means no camera movement or extra effects)
 
-Alonso = main character
+Alonso = main character <br>
 Cynthi = friend
 
 
